@@ -57,7 +57,7 @@ def startup_event():
 
 @app.get("/")
 def home():
-    return {"message": "Backend is running successfully 🚀"}
+    return {"message": "Backend is running successfully "}
 
 # 📌 GET ALL USERS
 @app.get("/users")
